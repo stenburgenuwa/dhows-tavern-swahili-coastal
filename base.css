@@ -74,3 +74,8 @@ dialog{border:0;padding:0;color:inherit;max-width:none;max-height:none}dialog:no
 .cue{position:fixed;inset:auto 0 calc(66px + env(safe-area-inset-bottom));z-index:34;display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;font-size:16px;font-weight:700;transition:opacity .2s,visibility 0s}.cue.gone{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}.cue svg{width:20px;height:20px}
 body{padding-bottom:0}}
 @media(max-width:899px) and (prefers-reduced-motion:no-preference){.cue svg{animation:nudge 1.3s ease-in-out .8s 5}@keyframes nudge{0%,100%{transform:none}50%{transform:translateY(5px)}}.explore svg{animation:peek .5s ease-in-out 2.2s 3}@keyframes peek{50%{transform:scale(1.22)}}}
+
+/* the same invitation on wide screens: a small slip at the middle of the lower edge */
+@media(min-width:900px){.cue{position:fixed;left:50%;bottom:0;translate:-50% 0;z-index:34;display:flex;align-items:center;gap:10px;font-size:17px;font-weight:500;line-height:1.2;white-space:nowrap;transition:opacity .2s,translate .3s,visibility 0s}.cue b{font-weight:700}.cue svg{width:20px;height:20px}.cue.gone{opacity:0;visibility:hidden;translate:-50% 100%;transition:opacity .2s,translate .3s,visibility 0s .3s}}
+@media(min-width:900px) and (prefers-reduced-motion:no-preference){.cue svg{animation:nudge2 1.5s ease-in-out 1s 6}@keyframes nudge2{0%,100%{transform:none}50%{transform:translateY(5px)}}}
+

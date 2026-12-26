@@ -176,3 +176,21 @@ svg .lw{fill:none;stroke:#fff;stroke-width:3.400;stroke-linecap:round;stroke-lin
 .hero .hero-do .acts{display:none}.hero .host{width:auto;max-width:calc(100% + 34px);height:min(94vw,calc(100svh - 390px));min-height:190px;margin-inline:auto;display:block}}
 @media(max-width:600px){main .acts:has(>.btn+.btn){flex-wrap:nowrap;gap:10px}main .acts:has(>.btn+.btn)>.btn{flex:1 1 auto;padding-inline:8px;font-size:16px;text-align:center;line-height:1.2}}
 @media(max-width:899px){.cue{background:#1d1a56;border:0}.hero .host{height:min(94vw,calc(100svh - 462px));min-height:176px}.hero .ji,.hero .saying{padding-bottom:0}}
+
+/* the line of cloths: every page hangs in its own colour, the page you are on hangs lower */
+.t-mango{--t:#ffc629;--tw:#1d1a56;--th:#d21f45}.t-mint{--t:#86dccb;--tw:#1d1a56;--th:#d21f45}.t-red{--t:#cf1d43;--tw:#fff;--th:#ffc629}.t-sea{--t:#1b5fd0;--tw:#fff;--th:#ffc629}.t-leaf{--t:#0a7350;--tw:#fff;--th:#ffc629}.t-night{--t:#1d1a56;--tw:#fff;--th:#ff86a8}.t-paper{--t:#ecebf6;--tw:#1d1a56;--th:#d21f45}
+@media(min-width:1241px){.bar{min-height:88px;align-items:center}.bar nav{align-self:flex-start;gap:5px}
+.bar nav a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;height:76px;padding:0 11px 23px;border:0;background:linear-gradient(var(--th),var(--th)) 0 calc(100% - 12px)/100% 4px no-repeat var(--t);color:var(--tw);line-height:1;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%;transition:height .28s cubic-bezier(.2,1.5,.4,1)}
+.bar nav a b{font:800 18px/1 var(--hand)}.bar nav a i{font:600 14px/1 Atkinson,sans-serif}.bar nav{align-items:flex-start;height:76px}.bar nav a:hover{height:86px}.bar nav a[aria-current]{height:98px}.bar nav a:focus-visible{outline:3px solid var(--tw);outline-offset:-6px}}
+@media(min-width:1241px) and (prefers-reduced-motion:no-preference){.bar nav a[aria-current]{animation:hang .6s cubic-bezier(.2,1.4,.4,1) .15s both}@keyframes hang{from{height:76px}}}
+@media(max-width:1240px){.bar{border-top:0;padding-top:10px}.bar::before{content:"";position:absolute;inset:0 0 auto;height:14px;background:linear-gradient(90deg,#ffc629 0 16.66%,#86dccb 0 33.33%,#cf1d43 0 50%,#1b5fd0 0 66.66%,#0a7350 0 83.33%,#1d1a56 0) 0 0/336px 100%;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 0/14px 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 0/14px 100%}}
+#menu{background:#fff}#menu nav{display:grid;margin:12px calc(-1*var(--gut)) 24px}#menu nav a{justify-content:space-between;gap:14px;padding:0 var(--gut);min-height:56px;background:var(--t);color:var(--tw);font-size:27px}#menu nav a b{font:inherit}#menu nav a i{font:600 17px/1 Atkinson,sans-serif}#menu nav a[aria-current]{text-decoration:none;box-shadow:inset 9px 0 var(--th)}#menu nav a[aria-current] b{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px}
+
+/* the invitation to go on, wide screens: the corner of the next cloth. The next part also starts sooner, so it can be seen */
+@media(min-width:900px){.cue{background:linear-gradient(#ffc629,#ffc629) 0 13px/100% 4px no-repeat #1d1a56;color:#fff;padding:27px 28px 13px;-webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%;mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50%/14px 100%}.cue:hover span{text-decoration:underline;text-underline-offset:4px}.top+section{padding-top:36px}}
+@media(max-width:899px){.hero .host{height:min(94vw,calc(100svh - 472px))}}
+@media(min-width:1241px) and (max-width:1380px){.bar{gap:16px}.bar nav{gap:4px}.bar nav a{padding-inline:8px}.bar nav a b{font-size:17px}}
+@media(min-width:900px){.p-entertainment .cue{background:linear-gradient(#d21f45,#d21f45) 0 13px/100% 4px no-repeat #ffc629;color:#1d1a56}}
+@media(min-width:900px){.p-index .cue{translate:-6% 0}.p-index .cue.gone{translate:-6% 100%}}
+@media(min-width:900px){.p-menu .cue{left:41%}}
+@media(max-width:899px){html:not(:has(.p-menu)){scroll-padding-top:24px}#send{scroll-margin-top:0}}

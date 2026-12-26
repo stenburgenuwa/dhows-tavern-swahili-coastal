@@ -17,7 +17,10 @@
   burger.addEventListener('click', () => { menu.showModal(); burger.setAttribute('aria-expanded', 'true'); });
   menu.addEventListener('close', () => burger.setAttribute('aria-expanded', 'false'));
   $('.explore')?.addEventListener('click', (e) => { e.preventDefault(); menu.showModal(); });
-  { const cue = $('.cue'); if (cue) { const set = () => cue.classList.toggle('gone', scrollY > 30); addEventListener('scroll', set, { passive: true }); set(); } }
+  { const cue = $('.cue'); if (cue) { // it goes once the guest scrolls, and it never sits on top of a button or a field
+    const covers = () => { const r = cue.getBoundingClientRect(), y = innerHeight - r.height; return innerWidth >= 900 && $$('main .btn, main input, main select, main textarea').some((e) => { const b = e.getBoundingClientRect(); return b.width && b.left < r.right + 6 && b.right > r.left - 6 && b.top < innerHeight - 24 && b.bottom > y + 6; }); };
+    let blocked = false; const set = () => cue.classList.toggle('gone', blocked || scrollY > 30), look = () => { if (scrollY <= 30) blocked = covers(); set(); };
+    addEventListener('scroll', set, { passive: true }); addEventListener('resize', look); document.fonts?.ready.then(look); look(); } }
   $$('nav a', menu).forEach((a) => a.addEventListener('click', () => menu.close()));
 
   const X = '<button type="button" class="x" data-close aria-label="Close"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M6 6l16 16M22 6L6 22"/></svg></button>';
